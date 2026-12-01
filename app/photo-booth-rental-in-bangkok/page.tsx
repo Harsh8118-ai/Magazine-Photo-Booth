@@ -27,7 +27,7 @@ const areasText = cityData.areas.join(", ")
 export function generateMetadata(): Metadata {
     const title = "Luxury Photo Booth Rental in Bangkok | The Luxury Booths"
     const description =
-        "Luxury photo booth rental in Bangkok for weddings, corporate events, brand activations and private celebrations. Explore magazine, mirror and vintage booth experiences; international availability is confirmed on enquiry."
+        "Luxury photo booth rental in Bangkok for weddings, corporate launches and brand activations. Magazine, mirror and vintage booths available for international events."
     const canonicalUrl = "https://theluxurybooths.com/photo-booth-rental-in-bangkok"
 
     return {
@@ -482,6 +482,13 @@ export default function BangkokHomePage() {
                 className="py-16 sm:py-20 px-4 sm:px-6 bg-linear-to-r from-purple-900/20 to-blue-900/20"
             >
                 <div className="max-w-7xl mx-auto">
+                    
+                    <p className="text-center text-gray-400 text-sm mb-6">
+                        These client reviews are from events delivered in India.
+                        They demonstrate our experience and service quality and are not
+                        Thailand-specific event testimonials.
+                    </p>
+
                     <TestimonialCarousel />
                 </div>
             </SectionWrapper>

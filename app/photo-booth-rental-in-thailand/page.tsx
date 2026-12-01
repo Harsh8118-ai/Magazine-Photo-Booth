@@ -30,7 +30,7 @@ const areasText = cityData.areas.join(", ")
 export function generateMetadata(): Metadata {
     const title = "Luxury Photo Booth Rental in Thailand | The Luxury Booths"
     const description =
-        "Bring a premium magazine, mirror selfie and vintage photo booth experience to weddings, corporate events and celebrations in Thailand. International event availability is confirmed on enquiry."
+        "Luxury photo booth rental in Thailand for destination weddings, corporate events and celebrations. Premium magazine, mirror and vintage booths available on enquiry."
     const canonicalUrl = "https://theluxurybooths.com/photo-booth-rental-in-thailand"
 
     return {
@@ -480,6 +480,13 @@ export default function ThailandHomePage() {
                 className="py-16 sm:py-20 px-4 sm:px-6 bg-linear-to-r from-purple-900/20 to-blue-900/20"
             >
                 <div className="max-w-7xl mx-auto">
+                     
+                    <p className="text-center text-gray-400 text-sm mb-6">
+                        These client reviews are from events delivered in India.
+                        They demonstrate our experience and service quality and are not
+                        Thailand-specific event testimonials.
+                    </p>
+
                     <TestimonialCarousel />
                 </div>
             </SectionWrapper>
