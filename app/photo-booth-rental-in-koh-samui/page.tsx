@@ -747,7 +747,7 @@ export default function KohSamuiHomePage() {
             </section>
 
             {/* FAQs & Logistics Section */}
-            <section className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-gray-900/10 to-transparent">
+            <section id="faq-section" className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-gray-900/10 to-transparent">
                 <div className="max-w-4xl mx-auto">
                     <h3 className="font-display text-5xl font-bold text-center mb-16 text-gradient">
                         Frequently Asked Questions

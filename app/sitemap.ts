@@ -14,6 +14,12 @@ const cities = [
   "mumbai",
   "pune",
   "bangalore",
+  "thailand",
+  "bangkok",
+  "pattaya",
+  "phuket",
+  "chiang-mai",
+  "koh-samui"
 ]
 
 const blogSlugs = [
