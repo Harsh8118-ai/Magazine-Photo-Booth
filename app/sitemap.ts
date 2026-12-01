@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next"
 
 const baseUrl = "https://theluxurybooths.com"
 
-const cities = [
+const landingCities = [
   "delhi",
   "ghaziabad",
   "noida",
@@ -19,7 +19,21 @@ const cities = [
   "pattaya",
   "phuket",
   "chiang-mai",
-  "koh-samui"
+  "koh-samui",
+]
+
+const cities = [
+  "delhi",
+  "ghaziabad",
+  "noida",
+  "gurugram",
+  "faridabad",
+  "ahmedabad",
+  "jaipur",
+  "udaipur",
+  "mumbai",
+  "pune",
+  "bangalore",
 ]
 
 const blogSlugs = [
@@ -63,7 +77,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ]
 
-  const cityLandingRoutes: MetadataRoute.Sitemap = cities.map((city) => ({
+  const cityLandingRoutes: MetadataRoute.Sitemap = landingCities.map((city) => ({
     url: `${baseUrl}/photo-booth-rental-in-${city}`,
     lastModified: now,
     changeFrequency: "weekly",
