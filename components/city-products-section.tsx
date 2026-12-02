@@ -14,9 +14,9 @@ export default function CityProductsSection({
       id: "magazine",
       name: "Magazine Photo Booth",
       description: "The original luxury magazine photo booth experience with instant cover prints",
-      extraLine: `Most booked in ${cityName} for weddings & receptions`,
+      extraLine: `A premium magazine-cover experience for weddings and celebrations`,
       icon: "https://res.cloudinary.com/dpnykjono/image/upload/v1781264412/Products/Magazine.webp",
-      link: `/magazine-photo-booth/${cityName.toLowerCase()}`,
+      link: `/magazine-photo-booth/${citySlug.toLowerCase()}`,
       features: ["Instant prints", "Magazine covers", "Premium quality"],
     },
     // {
@@ -32,16 +32,16 @@ export default function CityProductsSection({
       id: "vintage",
       name: "Vintage Photo Booth",
       description: "Retro wooden booth with DSLR photography and instant prints in 30 seconds",
-      extraLine: `Loved for premium venues & celebrations near ${cityName}`,
+      extraLine: `A timeless photo experience for weddings and premium celebrations`,
       icon: "https://res.cloudinary.com/dpnykjono/image/upload/v1771402905/vintage-booth.webp",
-      link: `/vintage-photo-booth/${cityName.toLowerCase()}`,
+      link: `/vintage-photo-booth/${citySlug.toLowerCase()}`,
       features: ["DSLR quality", "Instant prints", "Wooden design"],
     },
     {
       id: "mirror-photo",
       name: "Mirror Photo Booth",
       description: "Luxury interactive magic mirror booth with touchscreen animations and instant premium prints",
-      extraLine: `Perfect for corporate events & brand activations in ${cityName}`,
+      extraLine: `Interactive entertainment for celebrations and brand experiences`,
       icon: "https://res.cloudinary.com/dpnykjono/image/upload/v1780398156/Mirror-1-8.webp",
       link: "/mirror-photo-booth",
       color: "purple",
@@ -131,7 +131,7 @@ export default function CityProductsSection({
           </div>
 
           <p className="text-center text-gray-500 text-xs sm:text-sm mt-6">
-            On-time luxury setup across {cityName} • Instant prints • Trained team on-site
+            Event availability, staffing, setup timing and logistics are confirmed according to the event location and requirements.
           </p>
         </div>
       </div>
