@@ -248,8 +248,44 @@ export default function PattayaHomePage() {
         },
     ];
 
+    const breadcrumbSchema = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement: [
+            {
+                "@type": "ListItem",
+                position: 1,
+                name: "Home",
+                item: "https://theluxurybooths.com/",
+            },
+            {
+                "@type": "ListItem",
+                position: 2,
+                name: "Photo Booth Rental",
+                item: "https://theluxurybooths.com/products",
+            },
+            {
+                "@type": "ListItem",
+                position: 3,
+                name: "Thailand",
+                item: "https://theluxurybooths.com/photo-booth-rental-in-thailand",
+            },
+            {
+                "@type": "ListItem",
+                position: 4,
+                name: "Pattaya",
+                item: "https://theluxurybooths.com/photo-booth-rental-in-pattaya",
+            },
+        ],
+    }
+
     return (
         <main className="min-h-screen bg-black text-white overflow-x-hidden overflow-y-visible">
+
+            <Script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+            />
 
             <Script
                 id="schema-pattaya"
