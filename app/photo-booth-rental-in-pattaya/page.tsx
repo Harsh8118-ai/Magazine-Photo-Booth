@@ -333,8 +333,100 @@ export default function PattayaHomePage() {
                 </div>
             </SectionWrapper>
 
-            {/* ✅ Products Section (City-aware) */}
+            {/* Products Section */}
             <CityProductsSection citySlug="pattaya" cityName={cityData.name} />
+
+            {/* Pattaya Destination Wedding & Resort Experiences */}
+            <SectionWrapper
+                id="pattaya-event-experiences"
+                ariaLabel="Photo booth experiences for Pattaya destination weddings and resort celebrations"
+                className="py-16 sm:py-20 px-4 sm:px-6 bg-linear-to-b from-black via-gray-900/40 to-black"
+            >
+                <div className="max-w-6xl mx-auto">
+
+                    <div className="max-w-3xl mx-auto text-center mb-14">
+                        <p className="uppercase tracking-[0.3em] text-sm text-gold mb-4">
+                            Pattaya Destination Celebrations
+                        </p>
+
+                        <h2 className="font-display text-3xl sm:text-5xl font-bold text-gradient mb-6">
+                            Photo Booth Experiences for Pattaya Weddings & Celebrations
+                        </h2>
+
+                        <p className="text-gray-400 text-base sm:text-lg leading-relaxed">
+                            Pattaya is a destination to consider for resort celebrations,
+                            private gatherings and wedding events. In these settings,
+                            entertainment should complement the atmosphere of the occasion
+                            while giving guests something memorable to take home.
+                            A premium photo booth can add an interactive element to
+                            wedding receptions, celebrations and private events.
+                        </p>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Destination Weddings
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Wedding photo booth experiences can be incorporated into
+                                welcome celebrations, wedding receptions and evening
+                                functions. Personalised magazine covers, couple names,
+                                wedding dates and coordinated design elements can make
+                                the experience feel connected to the celebration.
+                            </p>
+                        </div>
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Resort Celebrations
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Resort events often bring together guests across different
+                                parts of a celebration. Booth placement should complement
+                                the event layout, available space and guest movement,
+                                whether the experience is planned for a reception,
+                                ballroom or private function.
+                            </p>
+                        </div>
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Private Parties & Social Events
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Birthdays, anniversaries, milestone celebrations and
+                                private gatherings can use interactive photography
+                                as a shared guest activity. Instant prints and
+                                personalised designs give attendees a physical
+                                keepsake from the occasion.
+                            </p>
+                        </div>
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Beachside & Hospitality Events
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Events in open-air or beachside settings need additional
+                                consideration for lighting, weather exposure, surface
+                                conditions, power access and equipment protection.
+                                The final booth arrangement should be planned around
+                                the actual venue environment.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <p className="text-center text-gray-500 text-sm mt-10 max-w-3xl mx-auto">
+                        International bookings in Pattaya are subject to individual
+                        availability and confirmation of travel, staffing, venue
+                        conditions and event logistics.
+                    </p>
+
+                </div>
+            </SectionWrapper>
 
             {/* Event Gallery Section */}
             <SectionWrapper
@@ -482,7 +574,7 @@ export default function PattayaHomePage() {
                 className="py-16 sm:py-20 px-4 sm:px-6 bg-linear-to-r from-purple-900/20 to-blue-900/20"
             >
                 <div className="max-w-7xl mx-auto">
-                     
+
                     <p className="text-center text-gray-400 text-sm mb-6">
                         These client reviews are from events delivered in India.
                         They demonstrate our experience and service quality and are not
@@ -508,8 +600,7 @@ export default function PattayaHomePage() {
                         </p>
 
                         <h2 className="font-display text-4xl sm:text-6xl font-bold text-white leading-tight mb-6">
-                            Luxury Experiences For <br />
-                            Brands, Weddings & Premium Events
+                           Destination Weddings & Resort <br /> Celebrations in Pattaya
                         </h2>
 
                         <p className="max-w-4xl mx-auto text-gray-400 text-lg leading-relaxed">

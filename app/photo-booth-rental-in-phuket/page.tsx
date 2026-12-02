@@ -333,8 +333,100 @@ export default function PhuketHomePage() {
                 </div>
             </SectionWrapper>
 
-            {/* ✅ Products Section (City-aware) */}
+            {/* Products Section */}
             <CityProductsSection citySlug="phuket" cityName={cityData.name} />
+
+            {/* Phuket Destination Wedding & Resort Experiences */}
+            <SectionWrapper
+                id="phuket-event-experiences"
+                ariaLabel="Photo booth experiences for Phuket destination weddings and luxury resorts"
+                className="py-16 sm:py-20 px-4 sm:px-6 bg-linear-to-b from-black via-gray-900/40 to-black"
+            >
+                <div className="max-w-6xl mx-auto">
+
+                    <div className="max-w-3xl mx-auto text-center mb-14">
+                        <p className="uppercase tracking-[0.3em] text-sm text-gold mb-4">
+                            Phuket Destination Events
+                        </p>
+
+                        <h2 className="font-display text-3xl sm:text-5xl font-bold text-gradient mb-6">
+                            Luxury Photo Booth Experiences for Phuket Weddings & Resorts
+                        </h2>
+
+                        <p className="text-gray-400 text-base sm:text-lg leading-relaxed">
+                            Phuket is a destination considered for wedding celebrations,
+                            resort gatherings and private events. For occasions that bring
+                            guests together from different locations, an interactive
+                            photo booth can create a shared experience and personalised
+                            keepsakes. The design can be planned around the event theme,
+                            guest profile and overall venue setting.
+                        </p>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Destination Wedding Celebrations
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                From welcome functions to wedding receptions, a magazine
+                                photo booth can become part of the guest entertainment.
+                                Personalised covers, couple names, event dates and
+                                coordinated artwork can help carry the wedding identity
+                                into the photographs guests take home.
+                            </p>
+                        </div>
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Luxury Resorts & Hospitality
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Resort-based events require an experience that fits
+                                naturally into the property and event layout. Booth
+                                positioning, guest circulation, lighting and access
+                                to the setup area should be reviewed with the event
+                                organiser and venue before the event.
+                            </p>
+                        </div>
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Beach Celebrations & Outdoor Events
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Outdoor celebrations introduce considerations such as
+                                wind, humidity, changing light, flooring and equipment
+                                protection. The booth location and setup plan should
+                                be selected according to the actual event environment
+                                rather than assuming every outdoor area is suitable.
+                            </p>
+                        </div>
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Wedding Planners & Event Teams
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Wedding planners and hospitality teams can share the
+                                event schedule, venue layout, guest count and design
+                                direction during the enquiry stage. This information
+                                helps assess the appropriate booth experience,
+                                branding requirements and practical arrangements.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <p className="text-center text-gray-500 text-sm mt-10 max-w-3xl mx-auto">
+                        Phuket event enquiries are reviewed individually. International
+                        availability, travel, staffing, venue access and operational
+                        logistics must be confirmed before booking.
+                    </p>
+
+                </div>
+            </SectionWrapper>
 
             {/* Event Gallery Section */}
             <SectionWrapper
@@ -482,7 +574,7 @@ export default function PhuketHomePage() {
                 className="py-16 sm:py-20 px-4 sm:px-6 bg-linear-to-r from-purple-900/20 to-blue-900/20"
             >
                 <div className="max-w-7xl mx-auto">
-                     
+
                     <p className="text-center text-gray-400 text-sm mb-6">
                         These client reviews are from events delivered in India.
                         They demonstrate our experience and service quality and are not
@@ -508,8 +600,7 @@ export default function PhuketHomePage() {
                         </p>
 
                         <h2 className="font-display text-4xl sm:text-6xl font-bold text-white leading-tight mb-6">
-                            Luxury Experiences For <br />
-                            Brands, Weddings & Premium Events
+                            Destination Weddings & Luxury <br /> Resort Experiences in Phuket
                         </h2>
 
                         <p className="max-w-4xl mx-auto text-gray-400 text-lg leading-relaxed">

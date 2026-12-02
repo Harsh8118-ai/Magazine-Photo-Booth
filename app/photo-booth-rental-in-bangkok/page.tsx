@@ -333,8 +333,99 @@ export default function BangkokHomePage() {
                 </div>
             </SectionWrapper>
 
-            {/* ✅ Products Section (City-aware) */}
+            {/* Products Section */}
             <CityProductsSection citySlug="bangkok" cityName={cityData.name} />
+
+            {/* Bangkok Destination Event Experiences */}
+            <SectionWrapper
+                id="bangkok-event-experiences"
+                ariaLabel="Photo booth experiences for Bangkok corporate events and luxury venues"
+                className="py-16 sm:py-20 px-4 sm:px-6 bg-linear-to-b from-black via-gray-900/40 to-black"
+            >
+                <div className="max-w-6xl mx-auto">
+
+                    <div className="max-w-3xl mx-auto text-center mb-14">
+                        <p className="uppercase tracking-[0.3em] text-sm text-gold mb-4">
+                            Bangkok Event Experiences
+                        </p>
+
+                        <h2 className="font-display text-3xl sm:text-5xl font-bold text-gradient mb-6">
+                            Luxury Photo Booth Experiences for Bangkok Events
+                        </h2>
+
+                        <p className="text-gray-400 text-base sm:text-lg leading-relaxed">
+                            Bangkok is an important destination for corporate gatherings,
+                            brand presentations, product launches and premium celebrations.
+                            A thoughtfully designed photo booth can become an interactive
+                            feature of the event, giving guests an opportunity to participate
+                            while creating personalised photo keepsakes.
+                        </p>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Corporate Launches & Brand Activations
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                For product launches, corporate celebrations and brand
+                                activations, the booth experience can be designed around
+                                the event identity. Magazine-style covers, branded layouts
+                                and customised print designs can help connect the guest
+                                experience with the campaign or occasion.
+                            </p>
+                        </div>
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Luxury Hotels & Event Venues
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Hotel ballrooms, private event spaces and premium hospitality
+                                settings require an experience that complements the venue.
+                                Booth placement, backdrop design, guest movement and the
+                                overall visual presentation should be considered as part
+                                of the event layout.
+                            </p>
+                        </div>
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Large-Scale Event Planning
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Events with a high number of guests need careful planning
+                                around participation, print flow and booth positioning.
+                                The selected experience and operating arrangement should
+                                reflect the expected attendance, event schedule and
+                                requirements shared by the organiser.
+                            </p>
+                        </div>
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Venue Access & Event Logistics
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Before confirming an international booking, venue access,
+                                loading arrangements, installation windows, electrical
+                                requirements and equipment movement need to be reviewed.
+                                These details help establish a practical setup plan for
+                                the event.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <p className="text-center text-gray-500 text-sm mt-10 max-w-3xl mx-auto">
+                        International event enquiries are evaluated individually.
+                        Availability, travel, staffing, venue access and operational
+                        arrangements are confirmed before a booking is accepted.
+                    </p>
+
+                </div>
+            </SectionWrapper>
 
             {/* Event Gallery Section */}
             <SectionWrapper
@@ -482,7 +573,7 @@ export default function BangkokHomePage() {
                 className="py-16 sm:py-20 px-4 sm:px-6 bg-linear-to-r from-purple-900/20 to-blue-900/20"
             >
                 <div className="max-w-7xl mx-auto">
-                    
+
                     <p className="text-center text-gray-400 text-sm mb-6">
                         These client reviews are from events delivered in India.
                         They demonstrate our experience and service quality and are not
@@ -508,8 +599,7 @@ export default function BangkokHomePage() {
                         </p>
 
                         <h2 className="font-display text-4xl sm:text-6xl font-bold text-white leading-tight mb-6">
-                            Luxury Experiences For <br />
-                            Brands, Weddings & Premium Events
+                            Corporate & Brand <br /> Experiences in Bangkok
                         </h2>
 
                         <p className="max-w-4xl mx-auto text-gray-400 text-lg leading-relaxed">

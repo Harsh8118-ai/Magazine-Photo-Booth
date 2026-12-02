@@ -111,8 +111,8 @@ export default function ChiangMaiHomePage() {
         { slug: "bangkok", name: "Bangkok" },
         { slug: "pattaya", name: "Pattaya" },
         { slug: "phuket", name: "Phuket" },
-        { slug: "chiang-mai", name: "Chiang Mai", current: true},
-        { slug: "koh-samui", name: "Koh Samui"},
+        { slug: "chiang-mai", name: "Chiang Mai", current: true },
+        { slug: "koh-samui", name: "Koh Samui" },
     ]
 
     const faqs = [
@@ -330,8 +330,101 @@ export default function ChiangMaiHomePage() {
                 </div>
             </SectionWrapper>
 
-            {/* ✅ Products Section (City-aware) */}
+            {/* Products Section */}
             <CityProductsSection citySlug="chiang-mai" cityName={cityData.name} />
+
+            {/* Chiang Mai Destination Event Experiences */}
+            <SectionWrapper
+                id="chiang-mai-event-experiences"
+                ariaLabel="Photo booth experiences for Chiang Mai garden weddings and boutique resorts"
+                className="py-16 sm:py-20 px-4 sm:px-6 bg-linear-to-b from-black via-gray-900/40 to-black"
+            >
+                <div className="max-w-6xl mx-auto">
+
+                    <div className="max-w-3xl mx-auto text-center mb-14">
+                        <p className="uppercase tracking-[0.3em] text-sm text-gold mb-4">
+                            Chiang Mai Destination Celebrations
+                        </p>
+
+                        <h2 className="font-display text-3xl sm:text-5xl font-bold text-gradient mb-6">
+                            Photo Booth Experiences for Chiang Mai Weddings & Boutique Events
+                        </h2>
+
+                        <p className="text-gray-400 text-base sm:text-lg leading-relaxed">
+                            Chiang Mai can be considered for intimate destination
+                            celebrations, garden weddings and events hosted in
+                            boutique hospitality settings. In these environments,
+                            entertainment should complement the surroundings rather
+                            than compete with them. A carefully styled photo booth
+                            can give guests an interactive activity while creating
+                            personalised memories of the occasion.
+                        </p>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Garden Weddings
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Garden wedding environments call for thoughtful booth
+                                placement, visual coordination and guest-flow planning.
+                                The backdrop, magazine cover design and booth styling
+                                can be considered alongside the wedding's colours,
+                                décor and overall creative direction.
+                            </p>
+                        </div>
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Boutique Resorts & Hospitality
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Smaller event spaces may have specific access,
+                                installation and layout requirements. Venue dimensions,
+                                equipment movement, power availability and the event
+                                schedule should be reviewed before selecting the
+                                appropriate booth configuration.
+                            </p>
+                        </div>
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Intimate Destination Celebrations
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                For smaller weddings, anniversaries and private
+                                celebrations, the experience can be planned around
+                                the guest count and event format. Personalised
+                                magazine covers and instant prints can give
+                                attendees a keepsake that reflects the occasion.
+                            </p>
+                        </div>
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Hospitality & Private Events
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Private functions and hospitality events can use
+                                photo booth experiences as a guest engagement feature.
+                                The event brief, available space, lighting conditions
+                                and required branding should guide the final
+                                experience and setup plan.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <p className="text-center text-gray-500 text-sm mt-10 max-w-3xl mx-auto">
+                        International enquiries for Chiang Mai are considered
+                        individually, subject to availability and confirmation
+                        of travel, staffing, venue access and event logistics.
+                    </p>
+
+                </div>
+            </SectionWrapper>
 
             {/* Event Gallery Section */}
             <SectionWrapper
@@ -479,7 +572,7 @@ export default function ChiangMaiHomePage() {
                 className="py-16 sm:py-20 px-4 sm:px-6 bg-linear-to-r from-purple-900/20 to-blue-900/20"
             >
                 <div className="max-w-7xl mx-auto">
-                     
+
                     <p className="text-center text-gray-400 text-sm mb-6">
                         These client reviews are from events delivered in India.
                         They demonstrate our experience and service quality and are not
@@ -505,8 +598,7 @@ export default function ChiangMaiHomePage() {
                         </p>
 
                         <h2 className="font-display text-4xl sm:text-6xl font-bold text-white leading-tight mb-6">
-                            Luxury Experiences For <br />
-                            Brands, Weddings & Premium Events
+                            Garden Weddings & Boutique <br /> Event Experiences in Chiang Mai
                         </h2>
 
                         <p className="max-w-4xl mx-auto text-gray-400 text-lg leading-relaxed">

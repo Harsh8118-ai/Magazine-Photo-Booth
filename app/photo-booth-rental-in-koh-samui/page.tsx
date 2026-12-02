@@ -111,8 +111,8 @@ export default function KohSamuiHomePage() {
         { slug: "bangkok", name: "Bangkok" },
         { slug: "pattaya", name: "Pattaya" },
         { slug: "phuket", name: "Phuket" },
-        { slug: "chiang-mai", name: "Chiang Mai"},
-        { slug: "koh-samui", name: "Koh Samui", current: true},
+        { slug: "chiang-mai", name: "Chiang Mai" },
+        { slug: "koh-samui", name: "Koh Samui", current: true },
     ]
 
     const faqs = [
@@ -330,8 +330,101 @@ export default function KohSamuiHomePage() {
                 </div>
             </SectionWrapper>
 
-            {/* ✅ Products Section (City-aware) */}
+            {/* Products Section */}
             <CityProductsSection citySlug="koh-samui" cityName={cityData.name} />
+
+            {/* Koh Samui Island Wedding & Event Experiences */}
+            <SectionWrapper
+                id="koh-samui-event-experiences"
+                ariaLabel="Photo booth experiences for Koh Samui beach weddings, private villas and island resorts"
+                className="py-16 sm:py-20 px-4 sm:px-6 bg-linear-to-b from-black via-gray-900/40 to-black"
+            >
+                <div className="max-w-6xl mx-auto">
+
+                    <div className="max-w-3xl mx-auto text-center mb-14">
+                        <p className="uppercase tracking-[0.3em] text-sm text-gold mb-4">
+                            Koh Samui Island Celebrations
+                        </p>
+
+                        <h2 className="font-display text-3xl sm:text-5xl font-bold text-gradient mb-6">
+                            Luxury Photo Booth Experiences for Koh Samui Weddings & Villas
+                        </h2>
+
+                        <p className="text-gray-400 text-base sm:text-lg leading-relaxed">
+                            Koh Samui is a destination considered for beach weddings,
+                            private villa celebrations, resort gatherings and retreats.
+                            These events often involve detailed coordination between
+                            organisers, venues and suppliers. A premium photo booth
+                            can add a dedicated guest experience, with personalised
+                            prints designed around the event's identity.
+                        </p>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Beach Weddings
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Beach wedding functions require careful consideration
+                                of wind, humidity, lighting, flooring and equipment
+                                protection. The booth location should be assessed
+                                against the actual venue conditions, with a suitable
+                                covered or protected arrangement where required.
+                            </p>
+                        </div>
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Private Villas
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Villa events can have different access routes,
+                                installation areas and space limitations compared
+                                with conventional event venues. Entry dimensions,
+                                equipment movement, available power and guest
+                                circulation should be checked during planning.
+                            </p>
+                        </div>
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Island Resorts & Celebrations
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Resort celebrations may involve multiple functions
+                                and different event spaces. The booth experience,
+                                branding, installation schedule and operating
+                                requirements should be coordinated with the
+                                organiser's event programme and venue arrangements.
+                            </p>
+                        </div>
+
+                        <div className="glass-enhanced border border-gold/20 rounded-2xl p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                                Retreats & Island Logistics
+                            </h3>
+                            <p className="text-gray-400 leading-relaxed">
+                                Retreats and multi-day events require planning beyond
+                                the booth itself. Equipment transportation, arrival
+                                schedules, venue access, setup windows, staffing
+                                arrangements and contingency planning need to be
+                                considered before confirming the event.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <p className="text-center text-gray-500 text-sm mt-10 max-w-3xl mx-auto">
+                        Koh Samui bookings are subject to individual feasibility
+                        assessment and confirmation of international travel,
+                        staffing, equipment transport, venue access and island
+                        logistics.
+                    </p>
+
+                </div>
+            </SectionWrapper>
 
             {/* Event Gallery Section */}
             <SectionWrapper
@@ -479,7 +572,7 @@ export default function KohSamuiHomePage() {
                 className="py-16 sm:py-20 px-4 sm:px-6 bg-linear-to-r from-purple-900/20 to-blue-900/20"
             >
                 <div className="max-w-7xl mx-auto">
-                     
+
                     <p className="text-center text-gray-400 text-sm mb-6">
                         These client reviews are from events delivered in India.
                         They demonstrate our experience and service quality and are not
@@ -505,8 +598,7 @@ export default function KohSamuiHomePage() {
                         </p>
 
                         <h2 className="font-display text-4xl sm:text-6xl font-bold text-white leading-tight mb-6">
-                            Luxury Experiences For <br />
-                            Brands, Weddings & Premium Events
+                            Island Weddings & Private <br /> Villa Celebrations in Koh Samui
                         </h2>
 
                         <p className="max-w-4xl mx-auto text-gray-400 text-lg leading-relaxed">
