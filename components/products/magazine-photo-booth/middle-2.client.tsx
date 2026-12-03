@@ -32,40 +32,70 @@ const MiddleTwoSection = () => {
         },
     ];
 
+
     const images = [
         {
-            url: "https://res.cloudinary.com/dpnykjono/image/upload/v1769261764/reyansh-birthday-party-4.webp",
-            alt: "magazine photo booth at premium birthday party in Delhi NCR"
+            url: "https://res.cloudinary.com/dpnykjono/image/upload/f_auto,q_auto:good,c_limit,w_1000/v1769261764/reyansh-birthday-party-4.webp",
+            alt: "Magazine photo booth at a premium birthday party in Delhi NCR",
+            aspect: "original",
         },
         {
-            url: "https://res.cloudinary.com/dpnykjono/image/upload/v1769257579/taazaa.webp",
-            alt: "Vogue-style magazine photo booth branding at corporate event in Noida"
+            url: "https://res.cloudinary.com/dpnykjono/image/upload/f_auto,q_auto:good,c_limit,w_1000/v1769257579/taazaa.webp",
+            alt: "Vogue-style magazine photo booth branding at a corporate event in Noida",
+            aspect: "original",
         },
         {
-            url: "https://res.cloudinary.com/dpnykjono/image/upload/v1769340103/paras-and-anushree-3.webp",
-            alt: "Magazine photo booth at cocktail in Delhi NCR"
+            url: "https://res.cloudinary.com/dpnykjono/image/upload/f_auto,q_auto:good,c_limit,w_1000/v1769160644/1-3.webp",
+            alt: "Magazine photo booth setup for a wedding couple in Gurugram",
+            aspect: "original",
+        },
+       {
+            url: "https://res.cloudinary.com/dpnykjono/image/upload/f_auto,q_auto:good,c_limit,w_1000/v1769257579/taazaa-2.webp",
+            alt: "Corporate magazine photo booth for a brand activation in Delhi NCR",
+            aspect: "original",
+        }, 
+        {
+            url: "https://res.cloudinary.com/dpnykjono/image/upload/f_auto,q_auto:good,c_limit,w_1000/v1769340103/paras-and-anushree-3.webp",
+            alt: "Magazine photo booth at a cocktail event in Delhi NCR",
+            aspect: "original",
+        },   
+        {
+            url: "https://res.cloudinary.com/dpnykjono/image/upload/f_auto,q_auto:good,c_limit,w_1000/v1769261764/reyansh-birthday-party-3.webp",
+            alt: "Magazine photo booth experience at a children's birthday celebration",
+            aspect: "original",
         },
         {
-            url: "https://res.cloudinary.com/dpnykjono/image/upload/v1769348075/vikas-ans-sweta-4.webp",
-            alt: "magazine photo booth setup for wedding couple in Gurugram"
+            url: "https://res.cloudinary.com/dpnykjono/image/upload/f_auto,q_auto:good,c_limit,w_1000/v1769604826/jai-ans-shreya_rnea5o.webp",
+            alt: "Luxury wedding magazine photo booth with Vogue-style cover in Delhi",
+            aspect: "original",
         },
         {
-            url: "https://res.cloudinary.com/dpnykjono/image/upload/v1769261764/reyansh-birthday-party-3.webp",
-            alt: "magazine photo booth experience at kids birthday celebration"
+            url: "https://res.cloudinary.com/dpnykjono/image/upload/f_auto,q_auto:good,c_limit,w_1000/v1769348075/vikas-ans-sweta-3.webp",
+            alt: "Elegant magazine photo booth at a destination-style wedding",
+            aspect: "original",
         },
         {
-            url: "https://res.cloudinary.com/dpnykjono/image/upload/v1769257579/taazaa-2.webp",
-            alt: "Corporate magazine photo booth for brand activation event in Delhi NCR"
+            url: "https://res.cloudinary.com/dpnykjono/image/upload/f_auto,q_auto:good,c_limit,w_1000/v1769257579/taazaa-6.webp",
+            alt: "Magazine photo booth experience at a corporate event",
+            aspect: "original",
         },
         {
-            url: "https://res.cloudinary.com/dpnykjono/image/upload/v1769604826/jai-ans-shreya_rnea5o.webp",
-            alt: "Luxury wedding magazine photo booth with Vogue cover style in Delhi"
+            url: "https://res.cloudinary.com/dpnykjono/image/upload/f_auto,q_auto:good,c_limit,w_1000/v1781262040/For-Weddings-2.webp",
+            alt: "Magazine photo booth experience for a luxury wedding",
+            aspect: "original",
         },
         {
-            url: "https://res.cloudinary.com/dpnykjono/image/upload/v1769348075/vikas-ans-sweta-3.webp",
-            alt: "Elegant magazine photo booth for destination-style wedding shoot"
-        }
-    ];
+            url: "https://res.cloudinary.com/dpnykjono/image/upload/f_auto,q_auto:good,c_limit,w_1000/v1781262040/For-Weddings.webp",
+            alt: "Luxury wedding magazine photo booth photography experience",
+            aspect: "original",
+        },
+        {
+            url: "https://res.cloudinary.com/dpnykjono/image/upload/f_auto,q_auto:good,c_limit,w_1000/v1769160644/1-2.webp",
+            alt: "Luxury wedding magazine photo booth photography experience",
+            aspect: "original",
+        },
+    ]
+
 
     const faqSchema = {
         "@context": "https://schema.org",
@@ -269,37 +299,81 @@ const MiddleTwoSection = () => {
             <ScrollReveal direction="up" delay={0.2}>
                 <SectionWrapper
                     id="gallery-section"
-                    ariaLabel="Photo gallery of past events"
+                    ariaLabel="Magazine Photo Booth event photography gallery"
                     className="py-16 sm:py-20 px-4 sm:px-6"
                 >
                     <div className="max-w-7xl mx-auto">
-                        <h2 className="font-display text-3xl sm:text-5xl font-bold text-center mb-12 sm:mb-16 text-gradient">
-                            Event Gallery
-                        </h2>
 
-                        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 mb-8 sm:mb-12">
-                            {/* <div className="columns-2 sm:columns-3 lg:columns-4 gap-4 space-y-4 mb-12"> */}
-                            {images.map((image, index) => (
-                                <ScrollReveal key={index} direction="scale" delay={index * 0.05}>
-                                    <div className="break-inside-avoid overflow-hidden rounded-xl glass-enhanced scale-on-hover cursor-pointer">
+                        {/* Gallery Heading */}
+                        <div className="text-center mb-10 sm:mb-14">
+                            <p className="text-gold text-xs uppercase tracking-[0.3em] mb-3">
+                                Our Experiences
+                            </p>
 
-                                        <a href="/magazine-photo-booth/images">
-                                            <Image
-                                                src={image.url}
-                                                alt={image.alt}
-                                                width={800}
-                                                height={1000}
-                                                className="w-full h-auto object-cover hover:scale-105 transition-transform duration-500"
-                                                loading="lazy"
-                                                sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
-                                            /></a>
-                                    </div>
-                                </ScrollReveal>
-                            ))}
+                            <h2 className="font-display text-3xl sm:text-5xl font-bold text-gradient">
+                                Magazine Photo Booth Images
+                            </h2>
+
+                            <p className="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto mt-4">
+                                Explore moments captured at luxury weddings,
+                                corporate celebrations and unforgettable events.
+                            </p>
                         </div>
-                        {/* </div> */}
 
-                        <div className="text-center">
+                        {/* Pinterest Style Masonry Gallery */}
+                        <div className="columns-2 sm:columns-3 lg:columns-4 gap-3 sm:gap-4">
+
+                            {images.map((image, index) => (
+                                <div
+                                    key={image.url}
+                                    className="break-inside-avoid mb-3 sm:mb-4"
+                                >
+                                    <a
+                                        href="/magazine-photo-booth/images"
+                                        aria-label={`View magazine photo booth image ${index + 1}`}
+                                        className="group block overflow-hidden rounded-xl bg-neutral-900"
+                                    >
+                                        <div
+                                            className={`w-full overflow-hidden rounded-xl ${image.aspect === "original"
+                                                ? ""
+                                                : image.aspect === "square"
+                                                    ? "aspect-square"
+                                                    : image.aspect === "portrait"
+                                                        ? "aspect-4/5"
+                                                        : "aspect-3/5"
+                                                }`}
+                                        >
+                                            {image.aspect === "original" ? (
+                                                <Image
+                                                    src={image.url}
+                                                    alt={image.alt}
+                                                    width={1000}
+                                                    height={1000}
+                                                    sizes="(max-width: 639px) 50vw, (max-width: 1023px) 33vw, 25vw"
+                                                    loading="lazy"
+                                                    className="w-full h-auto object-contain"
+                                                />
+                                            ) : (
+                                                <div className="relative h-full w-full">
+                                                    <Image
+                                                        src={image.url}
+                                                        alt={image.alt}
+                                                        fill
+                                                        sizes="(max-width: 639px) 50vw, (max-width: 1023px) 33vw, 25vw"
+                                                        loading="lazy"
+                                                        className="object-cover transition-transform duration-700 group-hover:scale-105"
+                                                    />
+                                                </div>
+                                            )}
+                                        </div>
+                                    </a>
+                                </div>
+                            ))}
+
+                        </div>
+
+                        {/* View Full Gallery */}
+                        <div className="text-center mt-10 sm:mt-14">
                             <a href="/magazine-photo-booth/images">
                                 <Button3D
                                     variant="outline"

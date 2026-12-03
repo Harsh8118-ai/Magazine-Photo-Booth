@@ -11,7 +11,7 @@ const requirements = [
   {
     icon: Zap,
     title: "Power Access",
-    description: "One 15-amp electrical outlet",
+    description: "One 15 Ampere electrical outlet",
     details: ["Within 50 feet of setup", "Dedicated circuit preferred", "Standard 110V household outlet"],
   },
   {
@@ -34,7 +34,8 @@ export function VenueRequirements() {
       <h2 className="font-display text-5xl font-bold text-center mb-8 text-gradient">What We Need From Your Venue</h2>
 
       <p className="text-center text-gray-300 mb-12 text-lg max-w-3xl mx-auto">
-        To ensure the best photo booth experience, please confirm your venue meets these simple requirements. Our team
+        {/* To ensure the best photo booth experience, please confirm your venue meets these simple requirements.  */}
+        Our team
         will work with you to find the perfect setup location.
       </p>
 
@@ -45,7 +46,7 @@ export function VenueRequirements() {
               <div className="w-16 h-16 mx-auto mb-4 rounded-full glass flex items-center justify-center group-hover:neon-glow transition-all duration-300">
                 <req.icon className="h-8 w-8 text-gold" />
               </div>
-              <CardTitle className="font-display text-xl mb-2">{req.title}</CardTitle>
+              <CardTitle className="font-display text-xl mb-2 text-gray-500">{req.title}</CardTitle>
               <p className="text-purple-400 font-semibold">{req.description}</p>
             </CardHeader>
 

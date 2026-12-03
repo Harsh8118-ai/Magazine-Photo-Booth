@@ -312,7 +312,7 @@ export default function MagazinePhotoBooth() {
       {/* Footer - Enhanced with legal links */}
       <footer
         id="contact-section"
-        className="py-8 sm:py-12 px-4 sm:px-6 bg-gray-900 border-t border-gray-800"
+        className="py-8 sm:py-12 sm:pt-20 px-4 sm:px-6 bg-gray-900 border-t border-gray-800"
         role="contentinfo"
       >
         <div className="max-w-7xl mx-auto">
