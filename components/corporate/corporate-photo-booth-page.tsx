@@ -99,7 +99,7 @@ const experiences = [
     title: "Magazine Photo Booth",
     description:
       "Editorial-style magazine-cover portraits that can be designed around a campaign, company or event identity.",
-    image: "/magazine-photo-booth-corporate-events.webp",
+    image: "https://res.cloudinary.com/dpnykjono/image/upload/v1781264412/Products/Magazine.webp",
     alt: "Editorial magazine photo booth experience for corporate events",
     href: "/magazine-photo-booth",
     tag: "Brand storytelling",
@@ -431,20 +431,23 @@ export default function CorporatePhotoBoothPage() {
             <a href={makeWhatsAppUrl("Hello TLB, I would like to discuss branded photo booth customisation for a corporate event.")} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-3 rounded-full border border-[#D4AF37]/60 px-6 py-3 text-sm text-[#E3C36D] hover:bg-[#D4AF37] hover:text-black">
               Discuss brand customisation <ArrowRight size={16} />
             </a>
+
+            <div className="grid grid-cols-2 gap-3 sm:gap-5 mt-8">
+              <div className="rounded-2xl border border-white/10 bg-white/[0.035] p-5 sm:p-7">
+                <ImageIcon className="text-[#D4AF37]" size={24} />
+                <h3 className="mt-4 font-medium">Event-led artwork</h3>
+                <p className="mt-2 text-xs leading-6 text-white/50">Creative aligned with the campaign, event theme and visual identity.</p>
+              </div>
+              <div className="rounded-2xl border border-white/10 bg-white/[0.035] p-5 sm:p-7">
+                <Printer className="text-[#D4AF37]" size={24} />
+                <h3 className="mt-4 font-medium">Branded takeaways</h3>
+                <p className="mt-2 text-xs leading-6 text-white/50">Discuss logo placement and personalised print layouts for guests.</p>
+              </div></div>
+
           </div>
           <div className="grid grid-cols-2 gap-3 sm:gap-5">
             <div className="relative col-span-2 overflow-hidden rounded-2xl border border-white/10">
-              <Image src="/magazine-photo-booth-corporate-events.webp" alt="Custom corporate magazine booth creative" width={1200} height={650} sizes="(max-width: 768px) 100vw, 60vw" className="aspect-16/8 w-full object-cover" />
-            </div>
-            <div className="rounded-2xl border border-white/10 bg-white/[0.035] p-5 sm:p-7">
-              <ImageIcon className="text-[#D4AF37]" size={24} />
-              <h3 className="mt-4 font-medium">Event-led artwork</h3>
-              <p className="mt-2 text-xs leading-6 text-white/50">Creative aligned with the campaign, event theme and visual identity.</p>
-            </div>
-            <div className="rounded-2xl border border-white/10 bg-white/[0.035] p-5 sm:p-7">
-              <Printer className="text-[#D4AF37]" size={24} />
-              <h3 className="mt-4 font-medium">Branded takeaways</h3>
-              <p className="mt-2 text-xs leading-6 text-white/50">Discuss logo placement and personalised print layouts for guests.</p>
+              <Image src="https://res.cloudinary.com/dpnykjono/image/upload/v1769712833/simcorp_przalj.webp" alt="Custom corporate magazine booth creative" width={1000} height={850} sizes="(max-width: 768px) 100vw, 60vw" className="aspect-10/8 w-full object-cover" />
             </div>
           </div>
         </div>
