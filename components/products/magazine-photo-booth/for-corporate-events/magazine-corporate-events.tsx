@@ -770,7 +770,7 @@ export default function MagazineCorporateEvents() {
                 className="overflow-hidden rounded-2xl border border-white/10 bg-white/2.5"
               >
                 <div className="relative overflow-hidden">
-                  <Image
+                  <Image  
                     src={cover.image}
                     alt={cover.alt}
                     width={800}
