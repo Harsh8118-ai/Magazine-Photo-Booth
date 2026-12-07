@@ -71,6 +71,10 @@ export default function MagazinePhotoBooth() {
     ],
   };
 
+  const whatsappUrl = `https://wa.me/9266037002?text=${encodeURIComponent(
+  `Hi! I’m interested in booking The Magazine Photo Booth for an upcoming event. Please share availability, packages, and pricing details.`
+)}&utm_source=website&utm_medium=whatsapp&utm_campaign=booking_inquiry`
+
   return (<>
     <script
       type="application/ld+json"
@@ -110,6 +114,24 @@ export default function MagazinePhotoBooth() {
             Transform your guests into Vogue-style magazine cover stars with instant, high-quality prints they'll treasure
             forever.
           </p>
+
+          <div className="flex flex-wrap justify-center gap-4">
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-7 py-3 rounded-full bg-gold text-black font-semibold hover:bg-yellow-300 transition-colors"
+            >
+              Enquire for Your Event
+            </a>
+
+            <Link
+              href="#experience"
+              className="px-7 py-3 rounded-full border border-gold/40 text-white hover:border-gold hover:text-gold transition-colors"
+            >
+              Explore the Experience
+            </Link>
+          </div>
 
           {/* Use Cases Section - Magazine Theme */}
           <section className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-gold/10 to-transparent">
@@ -306,7 +328,7 @@ export default function MagazinePhotoBooth() {
         </div>
       </section>
 
-      {/* <MiddleTwo /> */}               
+      {/* <MiddleTwo /> */}
       <MiddleTwoSection />
 
       {/* Footer - Enhanced with legal links */}
@@ -321,7 +343,7 @@ export default function MagazinePhotoBooth() {
               <h3 className="font-display text-xl sm:text-2xl font-bold mb-4 text-gradient">The Luxury Booths</h3>
               <p className="text-gray-400 mb-4 text-sm sm:text-base">
                 The Luxury Booths is a luxury photo booth experience brand for premium weddings,
-                corporate events, and VIP celebrations.  
+                corporate events, and VIP celebrations.
               </p>
               <div className="flex space-x-4">
                 {[

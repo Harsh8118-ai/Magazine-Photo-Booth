@@ -82,6 +82,10 @@ export default function MagazinePhotoBoothCity({
     ],
   };
 
+  const whatsappUrl = `https://wa.me/9266037002?text=${encodeURIComponent(
+    `Hi! I’m interested in booking The Magazine Photo Booth in ${locationText} for an upcoming event. Please share availability, packages, and pricing details.`
+  )}&utm_source=website&utm_medium=whatsapp&utm_campaign=booking_inquiry`
+
   return (<>
 
     <script
@@ -127,315 +131,333 @@ export default function MagazinePhotoBoothCity({
             forever.
           </p>
 
-          {/* Use Cases Section */}
-          <section className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-gold/10 to-transparent">
-            <div className="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-start sm:gap-12 lg:gap-20">
-              {/* Left Image */}
-              <div className="w-full sm:w-auto flex justify-center sm:justify-start mb-8 sm:mb-0">
-                <div className="relative rounded-xl overflow-hidden glass-enhanced border border-gold/30">
-                  <Image
-                    src="/magazine-photo-booth.webp"
-                    alt={`magazine-photo-booth in ${locationText}`}
-                    width={400}
-                    height={500}
-                    className="object-cover"
-                    sizes="(max-width: 768px) 100vw, 400px"
-                    priority
-                  />
-                </div>
-              </div>
+          <div className="flex flex-wrap justify-center gap-4">
+            <a
+              href={whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-7 py-3 rounded-full bg-gold text-black font-semibold hover:bg-yellow-300 transition-colors"
+            >
+            Enquire for Your Event
+          </a>
 
-              {/* Right Highlights */}
-              <div className="w-full sm:w-auto flex-1">
-                <h2 className="text-3xl sm:text-4xl font-display font-bold mb-6 text-gradient text-center sm:text-left">
-                  Trusted Magazine Photo Booth Rental in {cityName}
-                </h2>
+          <Link
+            href="#experience"
+            className="px-7 py-3 rounded-full border border-gold/40 text-white hover:border-gold hover:text-gold transition-colors"
+          >
+            Explore the Experience
+          </Link>
+        </div>
 
-                <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
-                  Our Vogue Magazine Photo Booth is designed for events where presentation, branding, and guest experience truly
-                  matter. With editorial-style visuals and luxury execution, it delivers a Vogue magazine photo booth
-                  experience for premium events in {cityName}.
-                </p>
-
-                {/* ✅ City-based + fallback for India */}
-                {cityName ? (
-                  <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
-                    Serving {cityName} and nearby areas with premium on-site setup, professional execution, and instant
-                    magazine-cover prints for weddings, corporate events, exhibitions, and private parties.
-                  </p>
-                ) : (
-                  <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
-                    Available across Noida, Delhi NCR, Gurugram, Jaipur, Udaipur, Agra, and nearby cities. Our team travels
-                    pan-India for premium weddings, corporate events, and exhibitions.
-                  </p>
-                )}
-
-                <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
-                  Trusted for premium weddings and corporate events across {cityName} venues, banquet halls, and luxury farmhouses.
-                </p>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  {[
-                    {
-                      title: "Luxury Weddings & Receptions",
-                      description:
-                        "Create unforgettable keepsakes for your guests with celebrity-style magazine covers that perfectly complement premium wedding celebrations.",
-                    },
-                    {
-                      title: "Corporate Events & Brand Launches",
-                      description:
-                        "Deliver high-impact brand engagement with custom magazine layouts designed for corporate events, product launches, and activations.",
-                    },
-                    {
-                      title: "Exhibitions & Trade Shows",
-                      description:
-                        "Attract attention, increase footfall, and encourage social sharing with an interactive photo experience that stands out on the show floor.",
-                    },
-                    {
-                      title: "Private Parties & Milestone Celebrations",
-                      description:
-                        "Add a premium entertainment element to birthdays, anniversaries, and milestone celebrations with a truly luxury photo experience.",
-                    },
-                  ].map((item, index) => (
-                    <div
-                      key={index}
-                      className="glass-enhanced p-6 rounded-xl border border-gold/20 hover:border-gold/50 transition-all"
-                    >
-                      <h3 className="text-xl font-semibold mb-3 text-gold">{item.title}</h3>
-                      <p className="text-gray-400 leading-relaxed">{item.description}</p>
-                    </div>
-                  ))}
-                </div>
-
-                <p className="text-center sm:text-left text-gold/80 italic mt-12 max-w-3xl">
-                  With customizable layouts, premium materials, and professional execution, our magazine photo booth adapts
-                  effortlessly to different event styles and themes across {locationText}.
-                </p>
+        {/* Use Cases Section */}
+        <section className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-gold/10 to-transparent">
+          <div className="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-start sm:gap-12 lg:gap-20">
+            {/* Left Image */}
+            <div className="w-full sm:w-auto flex justify-center sm:justify-start mb-8 sm:mb-0">
+              <div className="relative rounded-xl overflow-hidden glass-enhanced border border-gold/30">
+                <Image
+                  src="/magazine-photo-booth.webp"
+                  alt={`magazine-photo-booth in ${locationText}`}
+                  width={400}
+                  height={500}
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 400px"
+                  priority
+                />
               </div>
             </div>
-          </section>
-        </div>
-      </section>
 
-      {/* Quote Section */}
-      <section className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-r from-gold/10 via-transparent to-gold/10">
-        <div className="max-w-3xl mx-auto text-center animate-fade-up">
-          <p className="text-3xl sm:text-4xl font-display font-bold text-gold mb-6 text-balance">
-            "Step Inside. Become the Cover Star."
-          </p>
-          <p className="text-lg sm:text-xl text-gray-300 leading-relaxed mb-4">
-            Our magazine photo booth doesn't just capture moments, it creates iconic, celebrity-style magazine covers that
-            guests will cherish and share for years to come.
-          </p>
-          <p className="text-gold/80 italic">The perfect blend of luxury, fun, and unforgettable memories.</p>
-        </div>
-      </section>
+            {/* Right Highlights */}
+            <div className="w-full sm:w-auto flex-1">
+              <h2 className="text-3xl sm:text-4xl font-display font-bold mb-6 text-gradient text-center sm:text-left">
+                Trusted Magazine Photo Booth Rental in {cityName}
+              </h2>
 
-      {/* Features Section */}
-      <section className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-gold/10 to-transparent">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-display font-bold mb-12 text-center text-gradient">
-            Why Choose Our Magazine Booth
-          </h2>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {features.map((feature, index) => {
-              const Icon = feature.icon
-              return (
-                <div
-                  key={index}
-                  className="glass-enhanced p-6 rounded-lg border border-gold/20 hover:border-gold/50 transition-all duration-500 hover:-translate-y-2"
-                >
-                  <Icon className="size-8 sm:size-10 text-gold mb-4 transition-colors group-hover:text-yellow-300" />
-                  <h3 className="text-lg font-bold mb-2">{feature.title}</h3>
-                  <p className="text-sm text-gray-400">{feature.description}</p>
-                </div>
-              )
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* Middle Sections */}
-      <div id="pricing">
-        <MiddleOneSection />
-      </div>
-
-      {/* Avaiable Cities  */}
-      <section className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-gold/10 to-transparent">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-display font-bold text-center text-gradient mb-4">
-            Available in These Cities
-          </h2>
-
-          <p className="text-center text-gray-300 max-w-3xl mx-auto mb-10 text-base sm:text-lg">
-            We provide luxury magazine photo booth services with premium setup and instant Vogue-style prints across major cities in India.
-            Select your city to see location-specific details.
-          </p>
-
-          <div className="flex flex-wrap justify-center gap-3">
-            {cities.map((city) => (
-              <Link
-                key={city.slug}
-                href={`/magazine-photo-booth/${city.slug}`}
-                className="px-4 py-2 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 hover:neon-glow transition-all text-sm sm:text-base"
-              >
-                {city.name} <span className="text-gray-400">({city.state})</span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-
-      <MiddleTwoSection />
-
-      {/* Footer */}
-      <footer
-        id="contact-section"
-        className="py-8 sm:py-12 sm:pt-20 px-4 sm:px-6 bg-gray-900 border-t border-gray-800"
-        role="contentinfo"
-      >
-        <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 mb-6 sm:mb-8">
-            <div className="sm:col-span-2 lg:col-span-1">
-              <h3 className="font-display text-xl sm:text-2xl font-bold mb-4 text-gradient">
-                The Luxury Booths
-              </h3>
-              <p className="text-gray-400 mb-4 text-sm sm:text-base">
-                The Luxury Booths is a luxury photo booth experience brand for premium weddings,
-                corporate events, and VIP celebrations.
+              <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
+                Our Vogue Magazine Photo Booth is designed for events where presentation, branding, and guest experience truly
+                matter. With editorial-style visuals and luxury execution, it delivers a Vogue magazine photo booth
+                experience for premium events in {cityName}.
               </p>
 
-              <div className="flex space-x-4">
+              {/* ✅ City-based + fallback for India */}
+              {cityName ? (
+                <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
+                  Serving {cityName} and nearby areas with premium on-site setup, professional execution, and instant
+                  magazine-cover prints for weddings, corporate events, exhibitions, and private parties.
+                </p>
+              ) : (
+                <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
+                  Available across Noida, Delhi NCR, Gurugram, Jaipur, Udaipur, Agra, and nearby cities. Our team travels
+                  pan-India for premium weddings, corporate events, and exhibitions.
+                </p>
+              )}
+
+              <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
+                Trusted for premium weddings and corporate events across {cityName} venues, banquet halls, and luxury farmhouses.
+              </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 {[
                   {
-                    name: "facebook",
-                    url: "https://www.facebook.com/profile.php?id=61570489859940",
-                    icon: <Facebook className="w-5 h-5" />,
-                    color: "hover:text-blue-500",
+                    title: "Luxury Weddings & Receptions",
+                    description:
+                      "Create unforgettable keepsakes for your guests with celebrity-style magazine covers that perfectly complement premium wedding celebrations.",
                   },
                   {
-                    name: "instagram",
-                    url: "https://www.instagram.com/theluxurybooths",
-                    icon: <Instagram className="w-5 h-5" />,
-                    color: "hover:text-pink-500",
+                    title: "Corporate Events & Brand Launches",
+                    description:
+                      "Deliver high-impact brand engagement with custom magazine layouts designed for corporate events, product launches, and activations.",
                   },
                   {
-                    name: "twitter",
-                    url: "https://twitter.com",
-                    icon: <X className="w-5 h-5" />,
-                    color: "hover:text-sky-400",
+                    title: "Exhibitions & Trade Shows",
+                    description:
+                      "Attract attention, increase footfall, and encourage social sharing with an interactive photo experience that stands out on the show floor.",
                   },
                   {
-                    name: "linkedin",
-                    url: "https://www.linkedin.com/in/theluxurybooths",
-                    icon: <Linkedin className="w-5 h-5" />,
-                    color: "hover:text-blue-600",
+                    title: "Private Parties & Milestone Celebrations",
+                    description:
+                      "Add a premium entertainment element to birthdays, anniversaries, and milestone celebrations with a truly luxury photo experience.",
                   },
-                ].map((social) => (
-                  <a
-                    key={social.name}
-                    href={social.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`Visit our ${social.name} page`}
-                    className={`w-10 h-10 glass rounded-full flex items-center justify-center transition-all duration-300 cursor-pointer hover:neon-glow ${social.color}`}
+                ].map((item, index) => (
+                  <div
+                    key={index}
+                    className="glass-enhanced p-6 rounded-xl border border-gold/20 hover:border-gold/50 transition-all"
                   >
-                    {social.icon}
-                  </a>
+                    <h3 className="text-xl font-semibold mb-3 text-gold">{item.title}</h3>
+                    <p className="text-gray-400 leading-relaxed">{item.description}</p>
+                  </div>
                 ))}
               </div>
-            </div>
 
-            <div>
-              <h4 className="font-semibold mb-4 text-sm sm:text-base">Services</h4>
-              <ul className="space-y-2 text-gray-400 text-sm sm:text-base">
-                <li>
-                  <Link href="/magazine-photo-booth" className="hover:text-white transition-colors">
-                    Magazine Photo Booth
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/mirror-selfie-booth" className="hover:text-white transition-colors">
-                    Mirror Selfie Booth
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/vintage-photo-booth" className="hover:text-white transition-colors">
-                    Vintage Photo Booth
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/mirror-photo-booth" className="hover:text-white transition-colors">
-                    Mirror Photo Booth
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/strip-photo-booth" className="hover:text-white transition-colors">
-                    Strip Photo Booth
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/butterfly-drone" className="hover:text-white transition-colors">
-                    Butterfly Drone
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/" className="hover:text-white transition-colors">
-                    Polaroid Photo Booth (coming soon)
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            <div>
-              <h4 className="font-semibold mb-4 text-sm sm:text-base">Company</h4>
-              <ul className="space-y-2 text-gray-400 text-sm sm:text-base">
-                <li>
-                  <Link href="/#hero-section" className="hover:text-white transition-colors">
-                    Home
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/#products" className="hover:text-white transition-colors">
-                    Products
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/#about-section" className="hover:text-white transition-colors">
-                    About Us
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/#testimonials-section" className="hover:text-white transition-colors">
-                    Reviews
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            <div>
-              <h4 className="font-semibold mb-4 text-sm sm:text-base">Contact</h4>
-              <div className="space-y-2 text-gray-400 text-sm sm:text-base">
-                <p>
-                  <a href="tel:+919266037002">📞 +91-9266037002</a>
-                </p>
-                <p className="flex flex-row">
-                  <a href="mailto:enquiry@theluxurybooths.com">✉️ enquiry@theluxurybooths.com</a>
-                </p>
-                <p><a href="https://maps.app.goo.gl/3XDsYrDYf6ModdjA8">📍 Sector 73, Noida, Basi Bahuddin Nagar, Uttar Pradesh 201301</a></p>
-              </div>
+              <p className="text-center sm:text-left text-gold/80 italic mt-12 max-w-3xl">
+                With customizable layouts, premium materials, and professional execution, our magazine photo booth adapts
+                effortlessly to different event styles and themes across {locationText}.
+              </p>
             </div>
           </div>
-          <FloatingPricingButton />
-          <FooterClientTwo />
-        </div>
+        </section>
+      </div>
+    </section>
 
-        <div className="py-9 sm:hidden">
-          <span />
+    {/* Quote Section */}
+    <section className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-r from-gold/10 via-transparent to-gold/10">
+      <div className="max-w-3xl mx-auto text-center animate-fade-up">
+        <p className="text-3xl sm:text-4xl font-display font-bold text-gold mb-6 text-balance">
+          "Step Inside. Become the Cover Star."
+        </p>
+        <p className="text-lg sm:text-xl text-gray-300 leading-relaxed mb-4">
+          Our magazine photo booth doesn't just capture moments, it creates iconic, celebrity-style magazine covers that
+          guests will cherish and share for years to come.
+        </p>
+        <p className="text-gold/80 italic">The perfect blend of luxury, fun, and unforgettable memories.</p>
+      </div>
+    </section>
+
+    {/* Features Section */}
+    <section className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-gold/10 to-transparent">
+      <div className="max-w-6xl mx-auto">
+        <h2 className="text-3xl sm:text-4xl font-display font-bold mb-12 text-center text-gradient">
+          Why Choose Our Magazine Booth
+        </h2>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {features.map((feature, index) => {
+            const Icon = feature.icon
+            return (
+              <div
+                key={index}
+                className="glass-enhanced p-6 rounded-lg border border-gold/20 hover:border-gold/50 transition-all duration-500 hover:-translate-y-2"
+              >
+                <Icon className="size-8 sm:size-10 text-gold mb-4 transition-colors group-hover:text-yellow-300" />
+                <h3 className="text-lg font-bold mb-2">{feature.title}</h3>
+                <p className="text-sm text-gray-400">{feature.description}</p>
+              </div>
+            )
+          })}
         </div>
-      </footer>
-    </main></>
+      </div>
+    </section>
+
+    {/* Middle Sections */}
+    <div id="pricing">
+      <MiddleOneSection />
+    </div>
+
+    {/* Avaiable Cities  */}
+    <section className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-gold/10 to-transparent">
+      <div className="max-w-6xl mx-auto">
+        <h2 className="text-3xl sm:text-4xl font-display font-bold text-center text-gradient mb-4">
+          Available in These Cities
+        </h2>
+
+        <p className="text-center text-gray-300 max-w-3xl mx-auto mb-10 text-base sm:text-lg">
+          We provide luxury magazine photo booth services with premium setup and instant Vogue-style prints across major cities in India.
+          Select your city to see location-specific details.
+        </p>
+
+        <div className="flex flex-wrap justify-center gap-3">
+          {cities.map((city) => (
+            <Link
+              key={city.slug}
+              href={`/magazine-photo-booth/${city.slug}`}
+              className="px-4 py-2 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 hover:neon-glow transition-all text-sm sm:text-base"
+            >
+              {city.name} <span className="text-gray-400">({city.state})</span>
+            </Link>
+          ))}
+        </div>
+      </div>
+    </section>
+
+
+    <MiddleTwoSection />
+
+    {/* Footer */}
+    <footer
+      id="contact-section"
+      className="py-8 sm:py-12 sm:pt-20 px-4 sm:px-6 bg-gray-900 border-t border-gray-800"
+      role="contentinfo"
+    >
+      <div className="max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 mb-6 sm:mb-8">
+          <div className="sm:col-span-2 lg:col-span-1">
+            <h3 className="font-display text-xl sm:text-2xl font-bold mb-4 text-gradient">
+              The Luxury Booths
+            </h3>
+            <p className="text-gray-400 mb-4 text-sm sm:text-base">
+              The Luxury Booths is a luxury photo booth experience brand for premium weddings,
+              corporate events, and VIP celebrations.
+            </p>
+
+            <div className="flex space-x-4">
+              {[
+                {
+                  name: "facebook",
+                  url: "https://www.facebook.com/profile.php?id=61570489859940",
+                  icon: <Facebook className="w-5 h-5" />,
+                  color: "hover:text-blue-500",
+                },
+                {
+                  name: "instagram",
+                  url: "https://www.instagram.com/theluxurybooths",
+                  icon: <Instagram className="w-5 h-5" />,
+                  color: "hover:text-pink-500",
+                },
+                {
+                  name: "twitter",
+                  url: "https://twitter.com",
+                  icon: <X className="w-5 h-5" />,
+                  color: "hover:text-sky-400",
+                },
+                {
+                  name: "linkedin",
+                  url: "https://www.linkedin.com/in/theluxurybooths",
+                  icon: <Linkedin className="w-5 h-5" />,
+                  color: "hover:text-blue-600",
+                },
+              ].map((social) => (
+                <a
+                  key={social.name}
+                  href={social.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Visit our ${social.name} page`}
+                  className={`w-10 h-10 glass rounded-full flex items-center justify-center transition-all duration-300 cursor-pointer hover:neon-glow ${social.color}`}
+                >
+                  {social.icon}
+                </a>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <h4 className="font-semibold mb-4 text-sm sm:text-base">Services</h4>
+            <ul className="space-y-2 text-gray-400 text-sm sm:text-base">
+              <li>
+                <Link href="/magazine-photo-booth" className="hover:text-white transition-colors">
+                  Magazine Photo Booth
+                </Link>
+              </li>
+              <li>
+                <Link href="/mirror-selfie-booth" className="hover:text-white transition-colors">
+                  Mirror Selfie Booth
+                </Link>
+              </li>
+              <li>
+                <Link href="/vintage-photo-booth" className="hover:text-white transition-colors">
+                  Vintage Photo Booth
+                </Link>
+              </li>
+              <li>
+                <Link href="/mirror-photo-booth" className="hover:text-white transition-colors">
+                  Mirror Photo Booth
+                </Link>
+              </li>
+              <li>
+                <Link href="/strip-photo-booth" className="hover:text-white transition-colors">
+                  Strip Photo Booth
+                </Link>
+              </li>
+              <li>
+                <Link href="/butterfly-drone" className="hover:text-white transition-colors">
+                  Butterfly Drone
+                </Link>
+              </li>
+              <li>
+                <Link href="/" className="hover:text-white transition-colors">
+                  Polaroid Photo Booth (coming soon)
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-semibold mb-4 text-sm sm:text-base">Company</h4>
+            <ul className="space-y-2 text-gray-400 text-sm sm:text-base">
+              <li>
+                <Link href="/#hero-section" className="hover:text-white transition-colors">
+                  Home
+                </Link>
+              </li>
+              <li>
+                <Link href="/#products" className="hover:text-white transition-colors">
+                  Products
+                </Link>
+              </li>
+              <li>
+                <Link href="/#about-section" className="hover:text-white transition-colors">
+                  About Us
+                </Link>
+              </li>
+              <li>
+                <Link href="/#testimonials-section" className="hover:text-white transition-colors">
+                  Reviews
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-semibold mb-4 text-sm sm:text-base">Contact</h4>
+            <div className="space-y-2 text-gray-400 text-sm sm:text-base">
+              <p>
+                <a href="tel:+919266037002">📞 +91-9266037002</a>
+              </p>
+              <p className="flex flex-row">
+                <a href="mailto:enquiry@theluxurybooths.com">✉️ enquiry@theluxurybooths.com</a>
+              </p>
+              <p><a href="https://maps.app.goo.gl/3XDsYrDYf6ModdjA8">📍 Sector 73, Noida, Basi Bahuddin Nagar, Uttar Pradesh 201301</a></p>
+            </div>
+          </div>
+        </div>
+        <FloatingPricingButton />
+        <FooterClientTwo />
+      </div>
+
+      <div className="py-9 sm:hidden">
+        <span />
+      </div>
+    </footer>
+  </main ></>
   )
 }
