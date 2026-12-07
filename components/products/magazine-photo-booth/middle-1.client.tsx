@@ -125,7 +125,7 @@ export default function MiddleOneSection() {
 
                         {/* Heading */}
                         <ScrollReveal direction="up">
-                            <div className="mb-9 text-center sm:mb-12">
+                            <div className="mb-9 text-center sm:mb-12" id="experience">
                                 <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.3em] text-amber-300 sm:text-xs">
                                     The Experience
                                 </p>

@@ -998,7 +998,7 @@ export default async function CityHomePage({
 
           <div className="flex flex-wrap justify-center gap-3">
             {cities.map((city) => (
-              <Link   
+              <Link
                 key={city.slug}
                 href={`/photo-booth-rental-in-${city.slug}`}
                 className="px-4 py-2 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 hover:neon-glow transition-all text-sm sm:text-base"
@@ -1014,6 +1014,74 @@ export default async function CityHomePage({
           </p>
         </div>
       </section>
+
+
+      {/* 🌍 International Destinations */}
+      <section className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-gold/10 to-transparent">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-3xl sm:text-4xl font-display font-bold text-center text-gradient mb-4">
+            International Luxury Photo Booth Experiences
+          </h2>
+
+          <p className="text-center text-gray-300 max-w-3xl mx-auto mb-10 text-base sm:text-lg">
+            Explore our luxury photo booth experiences across international
+            destinations. From Magazine Photo Booth experiences to Mirror
+            Selfie Booth and Vintage Photo Booth, discover premium
+            entertainment for weddings, corporate events, and exclusive
+            celebrations worldwide.
+          </p>
+
+          <div className="flex flex-wrap justify-center gap-3">
+            <Link
+              href="/photo-booth-rental-in-thailand"
+              className="px-4 py-2 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 text-sm sm:text-base transition-colors"
+            >
+              Thailand
+            </Link>
+
+            <Link
+              href="/photo-booth-rental-in-bangkok"
+              className="px-4 py-2 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 text-sm sm:text-base transition-colors"
+            >
+              Bangkok
+            </Link>
+
+            <Link
+              href="/photo-booth-rental-in-phuket"
+              className="px-4 py-2 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 text-sm sm:text-base transition-colors"
+            >
+              Phuket
+            </Link>
+
+            <Link
+              href="/photo-booth-rental-in-pattaya"
+              className="px-4 py-2 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 text-sm sm:text-base transition-colors"
+            >
+              Pattaya
+            </Link>
+
+            <Link
+              href="/photo-booth-rental-in-chiang-mai"
+              className="px-4 py-2 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 text-sm sm:text-base transition-colors"
+            >
+              Chiang Mai
+            </Link>
+
+            <Link
+              href="/photo-booth-rental-in-koh-samui"
+              className="px-4 py-2 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 text-sm sm:text-base transition-colors"
+            >
+              Koh Samui
+            </Link>
+          </div>
+
+          <p className="text-center text-gray-400 text-sm sm:text-base mt-8">
+            Bringing premium photo booth experiences to destination weddings,
+            corporate activations, luxury celebrations, and VIP events.
+          </p>
+        </div>
+      </section>
+
 
       <section className="py-16 px-6">
         <div className="max-w-4xl mx-auto text-center">
@@ -1033,16 +1101,16 @@ export default async function CityHomePage({
             className="inline-flex mt-8 rounded-full border border-gold/30 px-6 py-3 hover:border-gold/60"
           >
             Explore Wedding Experiences
-          </Link>               
+          </Link>
 
         </div>
-      </section>                     
+      </section>
 
-      {/* FAQs & Logistics Section */}               
+      {/* FAQs & Logistics Section */}
       <section className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-gray-900/10 to-transparent">
-        <div className="max-w-4xl mx-auto">   
+        <div className="max-w-4xl mx-auto">
           <h3 className="font-display text-5xl font-bold text-center mb-16 text-gradient">
-            Frequently Asked Questions         
+            Frequently Asked Questions
           </h3>
 
           <Accordion type="single" collapsible className="space-y-4">
@@ -1058,12 +1126,12 @@ export default async function CityHomePage({
                 </AccordionItem>
               </div>
             ))}
-          </Accordion>   
+          </Accordion>
         </div>
       </section>
 
 
-      {/* Footer */}    
+      {/* Footer */}
       <footer
         id="contact-section"
         className="py-8 sm:py-12 px-4 sm:px-6 bg-gray-900 border-t border-gray-800"

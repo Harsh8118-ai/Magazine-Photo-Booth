@@ -200,7 +200,7 @@ export default function WhatsAppButton() {
 
           <p className="text-gray-300 text-sm sm:text-base">
             <span className="text-gold font-semibold">
-              50% advance
+              75% advance
             </span>{" "}
             required to confirm booking.
           </p>

@@ -516,8 +516,8 @@ export default function Hero() {
                                 image:
                                     "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=1200&auto=format&fit=crop",
                             },
-                        ].map((item, index) => (            
-  
+                        ].map((item, index) => (
+
                             <div
                                 key={index}
                                 className="group relative overflow-hidden rounded-[36px] border border-white/10 bg-white/5 backdrop-blur-2xl hover:border-gold/40 transition-all duration-700"
@@ -628,7 +628,7 @@ export default function Hero() {
                             >
                                 For Weddings
                             </a>
-                             <a
+                            <a
                                 href="/photo-booth-for-corporate-events"
                                 className="px-5 py-3 rounded-full border border-white/20 text-gray-200 hover:border-red-400 transition"
                             >
@@ -771,6 +771,74 @@ export default function Hero() {
                     </p>
                 </div>
             </section>
+
+
+            {/* 🌍 International Destinations */}
+            <section className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-gold/10 to-transparent">
+                <div className="max-w-6xl mx-auto">
+                    <h2 className="text-3xl sm:text-4xl font-display font-bold text-center text-gradient mb-4">
+                        International Luxury Photo Booth Experiences
+                    </h2>
+
+                    <p className="text-center text-gray-300 max-w-3xl mx-auto mb-10 text-base sm:text-lg">
+                        Explore our luxury photo booth experiences across international
+                        destinations. From Magazine Photo Booth experiences to Mirror
+                        Selfie Booth and Vintage Photo Booth, discover premium
+                        entertainment for weddings, corporate events, and exclusive
+                        celebrations worldwide.
+                    </p>
+
+                    <div className="flex flex-wrap justify-center gap-3">
+                        <Link
+                            href="/photo-booth-rental-in-thailand"
+                            className="px-4 py-2 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 text-sm sm:text-base transition-colors"
+                        >
+                            Thailand
+                        </Link>
+
+                        <Link
+                            href="/photo-booth-rental-in-bangkok"
+                            className="px-4 py-2 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 text-sm sm:text-base transition-colors"
+                        >
+                            Bangkok
+                        </Link>
+
+                        <Link
+                            href="/photo-booth-rental-in-phuket"
+                            className="px-4 py-2 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 text-sm sm:text-base transition-colors"
+                        >
+                            Phuket
+                        </Link>
+
+                        <Link
+                            href="/photo-booth-rental-in-pattaya"
+                            className="px-4 py-2 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 text-sm sm:text-base transition-colors"
+                        >
+                            Pattaya
+                        </Link>
+
+                        <Link
+                            href="/photo-booth-rental-in-chiang-mai"
+                            className="px-4 py-2 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 text-sm sm:text-base transition-colors"
+                        >
+                            Chiang Mai
+                        </Link>
+
+                        <Link
+                            href="/photo-booth-rental-in-koh-samui"
+                            className="px-4 py-2 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 text-sm sm:text-base transition-colors"
+                        >
+                            Koh Samui
+                        </Link>
+                    </div>
+
+                    <p className="text-center text-gray-400 text-sm sm:text-base mt-8">
+                        Bringing premium photo booth experiences to destination weddings,
+                        corporate activations, luxury celebrations, and VIP events.
+                    </p>
+                </div>
+            </section>
+
 
             <section className="py-16 px-6">
                 <div className="max-w-4xl mx-auto text-center">
