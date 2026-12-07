@@ -282,7 +282,7 @@ export default function PattayaHomePage() {
     return (
         <main className="min-h-screen bg-black text-white overflow-x-hidden overflow-y-visible">
 
-            <Script
+            <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
             />
@@ -636,7 +636,7 @@ export default function PattayaHomePage() {
                         </p>
 
                         <h2 className="font-display text-4xl sm:text-6xl font-bold text-white leading-tight mb-6">
-                           Destination Weddings & Resort <br /> Celebrations in Pattaya
+                            Destination Weddings & Resort <br /> Celebrations in Pattaya
                         </h2>
 
                         <p className="max-w-4xl mx-auto text-gray-400 text-lg leading-relaxed">

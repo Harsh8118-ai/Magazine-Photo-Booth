@@ -282,7 +282,7 @@ export default function BangkokHomePage() {
     return (
         <main className="min-h-screen bg-black text-white overflow-x-hidden overflow-y-visible">
 
-            <Script
+            <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
             />

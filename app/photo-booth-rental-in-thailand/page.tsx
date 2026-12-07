@@ -270,7 +270,7 @@ export default function ThailandHomePage() {
     return (
         <main className="min-h-screen bg-black text-white overflow-x-hidden overflow-y-visible">
 
-            <Script
+            <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
             />
@@ -510,7 +510,7 @@ export default function ThailandHomePage() {
                 className="py-16 sm:py-20 px-4 sm:px-6 bg-linear-to-r from-purple-900/20 to-blue-900/20"
             >
                 <div className="max-w-7xl mx-auto">
-                     
+
                     <p className="text-center text-gray-400 text-sm mb-6">
                         These client reviews are from events delivered in India.
                         They demonstrate our experience and service quality and are not
