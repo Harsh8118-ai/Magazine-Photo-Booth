@@ -72,8 +72,8 @@ export default function MagazinePhotoBooth() {
   };
 
   const whatsappUrl = `https://wa.me/9266037002?text=${encodeURIComponent(
-  `Hi! I’m interested in booking The Magazine Photo Booth for an upcoming event. Please share availability, packages, and pricing details.`
-)}&utm_source=website&utm_medium=whatsapp&utm_campaign=booking_inquiry`
+    `Hi! I’m interested in booking The Magazine Photo Booth for an upcoming event. Please share availability, packages, and pricing details.`
+  )}&utm_source=website&utm_medium=whatsapp&utm_campaign=booking_inquiry`
 
   return (<>
     <script
