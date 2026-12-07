@@ -156,16 +156,6 @@ export default function MagazinePhotoBooth() {
                 <h2 className="text-3xl sm:text-4xl font-display font-bold mb-6 text-gradient text-center sm:text-left">
                   Perfect for Every Premium Event in Delhi NCR
                 </h2>
-                <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
-                  Our Vogue Magazine Photo Booth is designed for events where presentation, branding, and guest experience truly matter.
-                  With editorial-style visuals and luxury execution, it delivers a Vogue Magazine Photo Booth experience for Premium Events across Delhi NCR.
-                </p>
-
-
-                <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
-                  Available across Noida, Delhi NCR, Gurugram, Ahmedabad, Jaipur, Udaipur, Banglore, Pune and nearby cities.
-                  Our team travels pan-India for premium weddings, corporate events, and exhibitions.
-                </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                   {[
@@ -200,9 +190,21 @@ export default function MagazinePhotoBooth() {
 
               </div>
             </div>
-            <p className="text-center mx-auto text-gold/80 italic mt-12 max-w-3xl">
-              With customizable layouts, premium materials, and professional execution, our magazine photo booth adapts effortlessly to different event styles and themes across Delhi NCR.
-            </p>
+
+            <div className="mt-5">
+              <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-5xl mx-auto text-center">
+                Our Vogue Magazine Photo Booth is designed for events where presentation, branding, and guest experience truly matter.
+                With editorial-style visuals and luxury execution, it delivers a Vogue Magazine Photo Booth experience for Premium Events across Delhi NCR.
+              </p>
+              <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-5xl mx-auto text-center">
+                Available across Noida, Delhi NCR, Gurugram, Ahmedabad, Jaipur, Udaipur, Banglore, Pune and nearby cities.
+                Our team travels pan-India for premium weddings, corporate events, and exhibitions.
+              </p>
+              <p className="text-center mx-auto text-gold/80 italic mt-12 max-w-5xl">
+                With customizable layouts, premium materials, and professional execution, our magazine photo booth adapts effortlessly to different event styles and themes across Delhi NCR.
+              </p>
+            </div>
+
           </section>
 
 
@@ -334,7 +336,7 @@ export default function MagazinePhotoBooth() {
       {/* Footer - Enhanced with legal links */}
       <footer
         id="contact-section"
-        className="py-8 sm:py-12 sm:pt-20 px-4 sm:px-6 bg-gray-900 border-t border-gray-800"
+        className="py-16 sm:py-12 sm:pt-20 px-4 sm:px-6 bg-gray-900 border-t border-gray-800"
         role="contentinfo"
       >
         <div className="max-w-7xl mx-auto">

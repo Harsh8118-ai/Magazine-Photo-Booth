@@ -173,29 +173,6 @@ export default function MagazinePhotoBoothCity({
                 Trusted Magazine Photo Booth Rental in {cityName}
               </h2>
 
-              <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
-                Our Vogue Magazine Photo Booth is designed for events where presentation, branding, and guest experience truly
-                matter. With editorial-style visuals and luxury execution, it delivers a Vogue magazine photo booth
-                experience for premium events in {cityName}.
-              </p>
-
-              {/* ✅ City-based + fallback for India */}
-              {cityName ? (
-                <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
-                  Serving {cityName} and nearby areas with premium on-site setup, professional execution, and instant
-                  magazine-cover prints for weddings, corporate events, exhibitions, and private parties.
-                </p>
-              ) : (
-                <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
-                  Available across Noida, Delhi NCR, Gurugram, Jaipur, Udaipur, Agra, and nearby cities. Our team travels
-                  pan-India for premium weddings, corporate events, and exhibitions.
-                </p>
-              )}
-
-              <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
-                Trusted for premium weddings and corporate events across {cityName} venues, banquet halls, and luxury farmhouses.
-              </p>
-
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 {[
                   {
@@ -228,12 +205,38 @@ export default function MagazinePhotoBoothCity({
                   </div>
                 ))}
               </div>
+            </div>
+          </div>
 
-              <p className="text-center sm:text-left text-gold/80 italic mt-12 max-w-3xl">
+          <div className="mt-5 text-center mx-auto max-w-5xl">
+             <p className="text-lg sm:text-xl text-gray-300 mb-8">
+                Our Vogue Magazine Photo Booth is designed for events where presentation, branding, and guest experience truly
+                matter. With editorial-style visuals and luxury execution, it delivers a Vogue magazine photo booth
+                experience for premium events in {cityName}.
+              </p>
+
+              {/* ✅ City-based + fallback for India */}
+              {cityName ? (
+                <p className="text-lg sm:text-xl text-gray-300 mb-8">
+                  Serving {cityName} and nearby areas with premium on-site setup, professional execution, and instant
+                  magazine-cover prints for weddings, corporate events, exhibitions, and private parties.
+                </p>
+              ) : (
+                <p className="text-lg sm:text-xl text-gray-300 mb-8">
+                  Available across Noida, Delhi NCR, Gurugram, Jaipur, Udaipur, Agra, and nearby cities. Our team travels
+                  pan-India for premium weddings, corporate events, and exhibitions.
+                </p>
+              )}
+
+              <p className="text-lg sm:text-xl text-gray-300 mb-8">
+                Trusted for premium weddings and corporate events across {cityName} venues, banquet halls, and luxury farmhouses.
+              </p>
+
+              <p className="text-center  text-gold/80 italic mt-12">
                 With customizable layouts, premium materials, and professional execution, our magazine photo booth adapts
                 effortlessly to different event styles and themes across {locationText}.
               </p>
-            </div>
+              
           </div>
         </section>
       </div>
@@ -315,7 +318,7 @@ export default function MagazinePhotoBoothCity({
     {/* Footer */}
     <footer
       id="contact-section"
-      className="py-8 sm:py-12 sm:pt-20 px-4 sm:px-6 bg-gray-900 border-t border-gray-800"
+      className="py-16 sm:py-12 sm:pt-20 px-4 sm:px-6 bg-gray-900 border-t border-gray-800"
       role="contentinfo"
     >
       <div className="max-w-7xl mx-auto">

@@ -15,7 +15,7 @@ import {
 } from "lucide-react"
 
 import FooterClientTwo from "@/components/hero/footer.client-2"
-import MiddleOneSection from "@/components/products/magazine-photo-booth/middle-1.client"
+import MiddleOneSection from "@/components/products/magazine-photo-booth/middle-1.client-thailand"
 import MiddleTwoSection from "@/components/products/magazine-photo-booth/middle-2.client"
 import FloatingPricingButton from "@/components/floating-pricing-button"
 
@@ -218,30 +218,6 @@ export default function MagazineThailand() {
                                 <h2 className="text-3xl sm:text-4xl font-display font-bold mb-6 text-gradient text-center sm:text-left">
                                     Trusted Magazine Photo Booth Rental in {cityName}
                                 </h2>
-
-                                <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
-                                    Our Vogue Magazine Photo Booth is designed for events where presentation, branding, and guest experience truly
-                                    matter. With editorial-style visuals and luxury execution, it delivers a Vogue magazine photo booth
-                                    experience for premium events in {cityName}.
-                                </p>
-
-                                {/* ✅ City-based + fallback for India */}
-                                {cityName ? (
-                                    <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
-                                        Serving {cityName} and nearby areas with premium on-site setup, professional execution, and instant
-                                        magazine-cover prints for weddings, corporate events, exhibitions, and private parties.
-                                    </p>
-                                ) : (
-                                    <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
-                                        Available across Noida, Delhi NCR, Gurugram, Jaipur, Udaipur, Agra, and nearby cities. Our team travels
-                                        pan-India for premium weddings, corporate events, and exhibitions.
-                                    </p>
-                                )}
-
-                                <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-3xl">
-                                    Trusted for premium weddings and corporate events across {cityName} venues, banquet halls, and luxury farmhouses.
-                                </p>
-
                                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                                     {eventTypes.map((item) => (
                                         <div
@@ -259,11 +235,37 @@ export default function MagazineThailand() {
                                     ))}
                                 </div>
 
-                                <p className="text-center sm:text-left text-gold/80 italic mt-12 max-w-3xl">
-                                    With customizable layouts, premium materials, and professional execution, our magazine photo booth adapts
-                                    effortlessly to different event styles and themes across {locationText}.
-                                </p>
+
                             </div>
+                        </div>
+                        <div className="mt-5 max-w-5xl text-center mx-auto">
+                            <p className="text-lg sm:text-xl text-gray-300 mb-8 ">
+                                Our Vogue Magazine Photo Booth is designed for events where presentation, branding, and guest experience truly
+                                matter. With editorial-style visuals and luxury execution, it delivers a Vogue magazine photo booth
+                                experience for premium events in {cityName}.
+                            </p>
+
+                            {/* ✅ City-based + fallback for India */}
+                            {cityName ? (
+                                <p className="text-lg sm:text-xl text-gray-300 mb-8 ">
+                                    Serving {cityName} and nearby areas with premium on-site setup, professional execution, and instant
+                                    magazine-cover prints for weddings, corporate events, exhibitions, and private parties.
+                                </p>
+                            ) : (
+                                <p className="text-lg sm:text-xl text-gray-300 mb-8">
+                                    Available across Noida, Delhi NCR, Gurugram, Jaipur, Udaipur, Agra, and nearby cities. Our team travels
+                                    pan-India for premium weddings, corporate events, and exhibitions.
+                                </p>
+                            )}
+
+                            <p className="text-lg sm:text-xl text-gray-300 mb-8">
+                                Trusted for premium weddings and corporate events across {cityName} venues, banquet halls, and luxury farmhouses.
+                            </p>
+
+                            <p className="text-center  text-gold/80 italic mt-12">
+                                With customizable layouts, premium materials, and professional execution, our magazine photo booth adapts
+                                effortlessly to different event styles and themes across {locationText}.
+                            </p>
                         </div>
                     </section>
                 </div>
@@ -315,52 +317,52 @@ export default function MagazineThailand() {
 
             {/* Avaiable Cities  */}
             <section className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-transparent via-gold/10 to-transparent">
-        <div className="max-w-6xl mx-auto">
-          <div className="flex items-center justify-center gap-2 mb-4">
-            <MapPin className="text-gold" size={22} />
+                <div className="max-w-6xl mx-auto">
+                    <div className="flex items-center justify-center gap-2 mb-4">
+                        <MapPin className="text-gold" size={22} />
 
-            <span className="text-gold uppercase tracking-widest text-sm font-semibold">
-              Thailand Destinations
-            </span>
-          </div>
+                        <span className="text-gold uppercase tracking-widest text-sm font-semibold">
+                            Thailand Destinations
+                        </span>
+                    </div>
 
-          <h2 className="text-3xl sm:text-4xl font-display font-bold text-center text-gradient mb-4">
-            Magazine Photo Booth Across Thailand
-          </h2>
+                    <h2 className="text-3xl sm:text-4xl font-display font-bold text-center text-gradient mb-4">
+                        Magazine Photo Booth Across Thailand
+                    </h2>
 
-          <p className="text-center text-gray-300 max-w-3xl mx-auto mb-10 text-base sm:text-lg">
-            Explore our destination-specific Magazine Photo Booth pages
-            covering Thailand's leading locations for destination weddings,
-            corporate events, exhibitions and premium celebrations.
-          </p>
+                    <p className="text-center text-gray-300 max-w-3xl mx-auto mb-10 text-base sm:text-lg">
+                        Explore our destination-specific Magazine Photo Booth pages
+                        covering Thailand's leading locations for destination weddings,
+                        corporate events, exhibitions and premium celebrations.
+                    </p>
 
-          <div className="flex flex-wrap justify-center gap-3">
-            {destinations.map((destination) => (
-              <Link
-                key={destination.slug}
-                href={`/magazine-photo-booth/${destination.slug}`}
-                className="px-4 py-3 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 hover:neon-glow transition-all text-sm sm:text-base"
-              >
-                {destination.name}
-              </Link>
-            ))}
-          </div>
+                    <div className="flex flex-wrap justify-center gap-3">
+                        {destinations.map((destination) => (
+                            <Link
+                                key={destination.slug}
+                                href={`/magazine-photo-booth/${destination.slug}`}
+                                className="px-4 py-3 rounded-full border border-gold/30 glass text-gray-200 hover:text-white hover:border-gold/60 hover:neon-glow transition-all text-sm sm:text-base"
+                            >
+                                {destination.name}
+                            </Link>
+                        ))}
+                    </div>
 
-          <p className="text-center text-gray-400 text-sm sm:text-base mt-8">
-            Explore Magazine Photo Booth experiences for weddings, corporate
-            activations, resort events and private celebrations across Thailand.
-          </p>
+                    <p className="text-center text-gray-400 text-sm sm:text-base mt-8">
+                        Explore Magazine Photo Booth experiences for weddings, corporate
+                        activations, resort events and private celebrations across Thailand.
+                    </p>
 
-          <div className="text-center mt-6">
-            <Link
-              href="/photo-booth-rental-in-thailand"
-              className="text-gold hover:text-yellow-300 underline underline-offset-4 transition-colors"
-            >
-              Explore all luxury photo booth services in Thailand
-            </Link>
-          </div>
-        </div>
-      </section>
+                    <div className="text-center mt-6">
+                        <Link
+                            href="/photo-booth-rental-in-thailand"
+                            className="text-gold hover:text-yellow-300 underline underline-offset-4 transition-colors"
+                        >
+                            Explore all luxury photo booth services in Thailand
+                        </Link>
+                    </div>
+                </div>
+            </section>
 
 
             <MiddleTwoSection />
@@ -368,7 +370,7 @@ export default function MagazineThailand() {
             {/* Footer */}
             <footer
                 id="contact-section"
-                className="py-8 sm:py-12 sm:pt-20 px-4 sm:px-6 bg-gray-900 border-t border-gray-800"
+                className="py-16 sm:py-12 sm:pt-20 px-4 sm:px-6 bg-gray-900 border-t border-gray-800"
                 role="contentinfo"
             >
                 <div className="max-w-7xl mx-auto">
