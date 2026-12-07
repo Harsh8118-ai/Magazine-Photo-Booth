@@ -3,7 +3,7 @@ import Image from "next/image"
 import { SectionWrapper } from "@/components/section-wrapper"
 import { ScrollReveal } from "@/components/scroll-reveal"
 import { ParallaxSection } from "@/components/parallax-section"
-import WhatsAppButton from "./whatsapp-button"
+import WhatsAppButton from "./whatsapp-button-thailand"
 
 const experiences = [
     {
