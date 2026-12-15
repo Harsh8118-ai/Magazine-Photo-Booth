@@ -5,7 +5,7 @@ import { ScrollReveal } from "@/components/scroll-reveal"
 import { ParallaxSection } from "@/components/parallax-section"
 import WhatsAppButton from "./whatsapp-button-thailand"
 
-const experiences = [
+const experiences = [   
     {
         number: "01",
         image: "https://res.cloudinary.com/dpnykjono/image/upload/f_auto,q_auto:good,c_fill,ar_4:5,g_auto,w_828/v1796283126/magazine-carousel.webp",
