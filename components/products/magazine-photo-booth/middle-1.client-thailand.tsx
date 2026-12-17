@@ -12,7 +12,7 @@ const experiences = [
         alt: "Illuminated luxury magazine photo booth display at an event",
         title: "The Magazine Display",
         description: "An illuminated magazine-style display at your celebration.",
-    },
+    },  
     {   
         number: "02",
         image: "https://res.cloudinary.com/dpnykjono/image/upload/f_auto,q_auto:good,c_fill,ar_4:5,g_auto,w_828/v1796283126/magazine-carousel-2.webp",
